@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Remove the CDATA section from `<f:comment>` in the `Icon` partial. Fluid 5
+  no longer strips it, so it commented nothing out and logged a deprecation
+  on every render; the HTML comment inside stays
+
 ## [5.0.2] — 2026-10-05
 
 ### Changed
